@@ -4,9 +4,9 @@ dependencies:
   version: 0.12.0
 - name: redis
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 20.11.5
+  version: 28.3.20
 - name: mongodb
   repository: oci://registry-1.docker.io/bitnamicharts
   version: 16.5.0
-digest: sha256:50f3b3bcfb80d4d6062c0300a6a7cd6ed2aee395946101157aacadcd4c1a9b0f
-generated: "2025-04-11T12:07:23.718873-06:00"
+digest: sha256:a525e64b64cb57fcf688c70814eec731bb0284fb7740564de1352fc1fd0c2a74
+generated: "2026-12-08T19:05:45.718756092Z"
